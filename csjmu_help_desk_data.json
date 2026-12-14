@@ -1,0 +1,2648 @@
+{
+  "meta": {
+    "project": "CSJMU Smart Student Help Desk",
+    "collected_on": "2026-12-08",
+    "language": "English",
+    "how_to_read": "Each record has a source with a type. official = csjmu.ac.in or a CSJMU portal. official_mirror = a third-party copy of a CSJMU directory. third_party = news or aggregator, treat as unverified. A field set to null means no reliable public source was found.",
+    "coverage": "About half of the roadmap could be filled from public sources. The rest needs on-campus visits or people. See data_gaps.",
+    "privacy": "Contacts are university officials, deans, directors and a few role-specific contacts from the published directory. The full faculty phone list (200+ people) was not copied. appointment_consent_obtained is false for everyone until they agree."
+  },
+  "campus": {
+    "name": "Chhatrapati Shahu Ji Maharaj University (formerly Kanpur University)",
+    "established": 1966,
+    "campus_area_acres": 264,
+    "location": "Kalyanpur, by G.T. Road, Kanpur - 208024",
+    "naac": "A++ (per university letterheads)",
+    "road_names_in_prototype": [
+      "Namrata Marg"
+    ],
+    "note": "No road names, building coordinates or entrance directions were found in public text sources. Take these from the master plan image and Google Maps pins.",
+    "sources": [
+      {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    ]
+  },
+  "portals": [
+    {
+      "id": "admission",
+      "name": "Admission Portal 2026-27 (Samarth)",
+      "url": "https://csjmuadm.samarth.edu.in/",
+      "use": "Online admission registration, public admission notices",
+      "source": {
+        "url": "https://csjmuadm.samarth.edu.in/",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Portal home page showed a registration deadline of 13 Nov 2026 and said registration is closed; watch for new cycles"
+      }
+    },
+    {
+      "id": "erp",
+      "name": "CSJMU ERP",
+      "url": "https://erp.csjmu.ac.in/",
+      "use": "Student login: exam form, fee payment, admit card",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "id": "results",
+      "name": "Result portal",
+      "url": "https://results.csjmu.ac.in/webpages/resultviewlogin.aspx",
+      "use": "Download results",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "id": "sis_results",
+      "name": "SIS - results",
+      "url": "https://sis.csjmu.ac.in/student/results",
+      "use": "NEP-pattern results",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2023/05/7.2.1-Best-Practice-03-Incorporation-of-the-state-of-the-art-ICT-and-digital-technology-for-education-and-University-management.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "sis_backpaper",
+      "name": "SIS - back paper",
+      "url": "https://sis.csjmu.ac.in/backpaper",
+      "use": "NEP-pattern back paper form",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2023/05/7.2.1-Best-Practice-03-Incorporation-of-the-state-of-the-art-ICT-and-digital-technology-for-education-and-University-management.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "sis_scrutiny",
+      "name": "SIS - scrutiny",
+      "url": "https://sis.csjmu.ac.in/scrutiny/index",
+      "use": "Apply for scrutiny of answer books",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2023/05/7.2.1-Best-Practice-03-Incorporation-of-the-state-of-the-art-ICT-and-digital-technology-for-education-and-University-management.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "scrutiny",
+      "name": "Scrutiny / challenge evaluation (student services)",
+      "url": "https://studentservices.csjmu.ac.in/WEBPAGES/frmScrutiny.aspx?SType=SCR",
+      "use": "Apply for scrutiny and challenge evaluation",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "id": "ssc",
+      "name": "Faceless Student Services (Student Support Cell)",
+      "url": "https://ssc.csjmu.ac.in/webpages/frmStudentLogin.aspx",
+      "use": "Degree/duplicate degree, duplicate marksheet, provisional certificate, migration certificate",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "id": "doc_verification",
+      "name": "Educational Document Verification Portal",
+      "url": "https://ssc.csjmu.ac.in/webpages/Verification/FrmDocumentVerificationStart.aspx",
+      "use": "For employers / HODs / Directors to verify documents (not medical, B.Tech, Ph.D.)",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "id": "ssc_misc_fee",
+      "name": "Fee payment for other miscellaneous services (SSC)",
+      "url": "https://erp.csjmu.ac.in/webPages/verification/PaymentOption/SSC_Public_PaymentMainPage.aspx",
+      "use": "Pay fee for offline SSC services",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "URL reconstructed from a PDF where it was broken by line wraps. Open it once and confirm it works."
+      }
+    },
+    {
+      "id": "fee_refund",
+      "name": "Fee Refund Portal",
+      "url": "https://feerefund.csjmu.ac.in/Login.aspx",
+      "use": "Apply online for withdrawal of admission and fee refund",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "URL reconstructed from a scanned PDF. Open it once and confirm it works."
+      }
+    },
+    {
+      "id": "hostel_app",
+      "name": "Hostel application (applications.csjmu.ac.in)",
+      "url": "https://applications.csjmu.ac.in/hostelapp/",
+      "use": "Hostel application system listed in the university ICT document",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2023/05/7.2.1-Best-Practice-03-Incorporation-of-the-state-of-the-art-ICT-and-digital-technology-for-education-and-University-management.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Link is from a 2023 document. Check it is still live."
+      }
+    },
+    {
+      "id": "up_scholarship",
+      "name": "UP Scholarship portal",
+      "url": "https://scholarship.up.gov.in",
+      "use": "UP government scholarship and fee reimbursement",
+      "source": {
+        "url": "https://www.careerindia.com/news/up-scholarship-2026-27-fresh-application-deadline-eligibility-verification-guide-011-67247.html",
+        "type": "third_party",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "nsp",
+      "name": "National Scholarship Portal",
+      "url": "https://scholarships.gov.in",
+      "use": "Central government scholarships",
+      "source": {
+        "url": "https://zeenews.india.com/education/nsp-2026-27-scholarship-update-from-dual-benefits-to-new-verification-process-check-what-s-changed-3072909.html",
+        "type": "third_party",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "website",
+      "name": "University website",
+      "url": "https://csjmu.ac.in/",
+      "use": "Notices, events, departments",
+      "source": {
+        "url": "https://csjmu.ac.in/home/",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "url": "https://www.facebook.com/csjmuofficial/",
+      "use": "Event posts",
+      "source": {
+        "url": "https://csjmu.ac.in/admissions2627/brochures/sahss.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "url": "https://www.instagram.com/csjmuofficial/",
+      "use": "Event posts",
+      "source": {
+        "url": "https://csjmu.ac.in/admissions2627/brochures/sahss.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@csjmuofficial",
+      "use": "Event videos",
+      "source": {
+        "url": "https://csjmu.ac.in/admissions2627/brochures/sahss.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    }
+  ],
+  "general_contacts": {
+    "main_phone": [
+      "0512-2246609",
+      "0512-2246608"
+    ],
+    "emails": {
+      "general": "info@csjmu.ac.in",
+      "student_services": "ssc@csjmu.ac.in",
+      "registrar": "registrar@csjmu.ac.in",
+      "controller_of_examinations": [
+        "coecsjmuniversity@gmail.com",
+        "coeoffice@csjmu.ac.in"
+      ],
+      "phd_admission": "phdinfo@csjmu.ac.in",
+      "research": "research@csjmu.ac.in"
+    },
+    "postal_address": "Chhatrapati Shahu Ji Maharaj University, Kalyanpur, Kanpur - 208024, Uttar Pradesh",
+    "source": [
+      {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/coe-408-2026.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Exam letterhead: phones 0512-2246609 and 0512-2246608, coeoffice@csjmu.ac.in"
+      }
+    ],
+    "prototype_only_unverified": {
+      "student_helpline": "88600 04609",
+      "note": "This number is in your prototype. I could not find it in any source during this research. Call-test it before keeping it."
+    }
+  },
+  "departments": [
+    {
+      "id": "admissions",
+      "name": "Admissions",
+      "summary": "Online admission for UG, PG and other programmes through the Samarth admission portal; B.Tech counselling and document verification at UIET.",
+      "documents": [],
+      "steps": [
+        "Register and apply on the admission portal csjmuadm.samarth.edu.in",
+        "Follow the programme-specific public notices on the portal for merit lists, counselling and enrolment dates",
+        "For B.Tech, document verification and fee submission are done at UIET, CSJMU, as per the counselling schedule",
+        "For Ph.D., contact phdinfo@csjmu.ac.in or research@csjmu.ac.in"
+      ],
+      "portal_ids": [
+        "admission"
+      ],
+      "contact_names": [
+        "Shri Kauslendra Kumar Pandey"
+      ],
+      "location": null,
+      "hours": null,
+      "documents_note": "Required documents differ by programme. Read the notice of the specific programme on the portal. Not compiled here.",
+      "location_note": "Needs on-campus check",
+      "status_note": "The portal showed registration as closed with a deadline of 13 Nov 2026. Watch the portal for later notices.",
+      "sources": [
+        {
+          "url": "https://csjmuadm.samarth.edu.in/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/04/Schedule-for-Counseeling-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "B.Tech counselling schedule 2026-27 (dates may be revised by the university)"
+        }
+      ]
+    },
+    {
+      "id": "exams",
+      "name": "Examinations",
+      "summary": "Exam forms, admit cards, results, scrutiny and challenge evaluation, mostly online via ERP and SIS.",
+      "documents": [
+        "CSJMU ERP login ID (provided by the university)",
+        "Exam fee (paid online via \"Pay now\" in ERP)"
+      ],
+      "steps": [
+        "Log in to erp.csjmu.ac.in with your university login ID",
+        "Fill the regular exam form and continue to the fee page",
+        "Pay the exam fee online with the Pay now link",
+        "After the fee shows success, submit and open the admit card window, choose the options and download or print the admit card",
+        "Download results from results.csjmu.ac.in (or sis.csjmu.ac.in/student/results for NEP-pattern results)",
+        "Apply online for scrutiny, and for challenge evaluation if needed"
+      ],
+      "portal_ids": [
+        "erp",
+        "results",
+        "sis_results",
+        "sis_backpaper",
+        "sis_scrutiny",
+        "scrutiny"
+      ],
+      "contact_names": [
+        "Shri Rakesh Kumar",
+        "Smt. Anjali Maurya"
+      ],
+      "location": null,
+      "hours": null,
+      "location_note": "Needs on-campus check",
+      "not_found": [
+        "Re-evaluation / scrutiny time limits and fee. Your prototype says 15 days and 30 days; I could not confirm them."
+      ],
+      "sources": [
+        {
+          "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University IT integration / examination process document"
+        }
+      ]
+    },
+    {
+      "id": "scholarships",
+      "name": "Scholarships",
+      "summary": "UP government and central scholarships verified by the institute nodal officer, plus the university Merit-cum-Means Scholarship.",
+      "documents": [
+        "For Merit-cum-Means: prescribed statement of particulars, parents income certificate from Tehsildar/Magistrate, affidavit that no other scholarship is received",
+        "For UP Scholarship (general list from news reports): Aadhaar-linked bank account details, income certificate, caste or EWS certificate if applicable, recent fee receipt, bonafide letter, passport photo, signature"
+      ],
+      "steps": [
+        "UP Scholarship: register and apply on scholarship.up.gov.in, take a printout, submit it with documents to the college, then track \"Forwarded by Institute\" status",
+        "UP Scholarship 2026-27 (reported): fresh registration closed 31 Oct 2026; printed form with documents due at college by 4 Nov 2026; payments reported from 21 Dec 2026 for fresh applicants",
+        "Merit-cum-Means: submit the form, income certificate and affidavit to your Director/Head of School or Department, who forwards it to the Registrar",
+        "Merit-cum-Means rate is 25 percent of annual tuition fee, for students in the top 25 percentile of their programme with parental income up to Rs 2,00,000 per year and no backlog"
+      ],
+      "portal_ids": [
+        "up_scholarship",
+        "nsp"
+      ],
+      "contact_names": [
+        "Dr. Anshu Yadav"
+      ],
+      "location": null,
+      "hours": null,
+      "location_note": "Needs on-campus check",
+      "not_found": [
+        "Name and room of the university scholarship nodal officer. Ask the Scholarship Section."
+      ],
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Merit-cum-Means Scholarship guidelines (from 2025-26)"
+        },
+        {
+          "url": "https://www.pw.live/news/up-scholarship-2026-27-deadline-to-submit-application",
+          "type": "third_party",
+          "collected_on": "2026-12-08",
+          "note": "UP Scholarship dates are from a news site, not the university. Check on the portal."
+        },
+        {
+          "url": "https://www.careerindia.com/news/up-scholarship-2026-27-fresh-application-deadline-eligibility-verification-guide-011-67247.html",
+          "type": "third_party",
+          "collected_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "migration",
+      "name": "Migration Certificate",
+      "summary": "Migration certificate through the Faceless Student Services portal.",
+      "documents": [
+        "University login for the SSC portal"
+      ],
+      "steps": [
+        "Open ssc.csjmu.ac.in and log in to the Faceless Student Services portal",
+        "Apply for the Migration Certificate online",
+        "Migration certificates are covered for all courses from 2013 (non-medical) and from 2015 (medical)"
+      ],
+      "portal_ids": [
+        "ssc"
+      ],
+      "contact_names": [
+        "Shri Vivek Kumar Tiwari"
+      ],
+      "location": null,
+      "hours": null,
+      "not_found": [
+        "Fee and processing time. Your prototype says 7 working days; not confirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Student Support Cell notice (Mar 2024)"
+        }
+      ]
+    },
+    {
+      "id": "hostel",
+      "name": "Hostel Facilities",
+      "summary": "Two boys hostels and four girls hostels on campus.",
+      "documents": [],
+      "steps": [
+        "Apply through the university hostel process after admission is confirmed",
+        "Contact the Chief Warden for allotment questions"
+      ],
+      "portal_ids": [
+        "hostel_app"
+      ],
+      "contact_names": [
+        "Dr. Birendra Pratap Singh"
+      ],
+      "location": null,
+      "hours": null,
+      "details": {
+        "hostel_count": {
+          "boys": 2,
+          "girls": 4
+        },
+        "names": {
+          "boys": [
+            "Shivaji Boys Hostel",
+            "Swarn Jayanti Boys Hostel"
+          ],
+          "girls": [
+            "Ganga Girls Hostel",
+            "Saraswati Girls Hostel",
+            "Triveni Girls Hostel",
+            "Kaveri Girls Hostel"
+          ]
+        },
+        "facilities": [
+          "Mess",
+          "Reading room",
+          "Common room",
+          "Badminton and basketball play grounds",
+          "Indoor games"
+        ]
+      },
+      "not_found": [
+        "Official hostel fee table. Third-party sites show different numbers, see hostels section."
+      ],
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "name": "Fee Payments",
+      "summary": "Fee payment through ERP and the miscellaneous-service payment page; refund through the Fee Refund Portal.",
+      "documents": [
+        "ERP login"
+      ],
+      "steps": [
+        "Pay course fees via the ERP / admission portal as notified for your programme",
+        "For SSC offline services pay via the SSC miscellaneous-services payment page and submit the receipt with the application within 15 days of payment",
+        "Do not pay SSC service fees directly into the university bank account",
+        "For withdrawal and refund, apply on the Fee Refund Portal"
+      ],
+      "portal_ids": [
+        "erp",
+        "ssc_misc_fee",
+        "fee_refund"
+      ],
+      "contact_names": [
+        "Shri Ashok Kumar Tripathi"
+      ],
+      "location": null,
+      "hours": null,
+      "not_found": [
+        "Course-wise fee table. It differs by programme and is shown on the admission portal and notices. Not compiled."
+      ],
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Student Support Cell notice (Mar 2024)"
+        },
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Withdrawal and Fee Refund Policy 2026-27"
+        }
+      ]
+    },
+    {
+      "id": "idcard",
+      "name": "ID Cards",
+      "summary": "Student ID card.",
+      "documents": [],
+      "steps": [],
+      "portal_ids": [],
+      "contact_names": [],
+      "location": null,
+      "hours": null,
+      "not_found": [
+        "No official ID card process, fee or counter found in public sources. Needs an office visit."
+      ],
+      "sources": []
+    },
+    {
+      "id": "records",
+      "name": "Academic Records",
+      "summary": "Degree, duplicate degree, duplicate marksheet, provisional certificate, transcript and other record services via the Student Support Cell.",
+      "documents": [
+        "Copy of valid photo ID",
+        "Copies of course-related marksheets (for offline services)",
+        "See the offline services list for service-specific documents"
+      ],
+      "steps": [
+        "Online (faceless portal): Degree/Duplicate degree for all courses from 1968, Duplicate marksheets for all courses from 1968, Provisional certificate for the current session, Migration certificate",
+        "Offline services (pay the fee on the SSC miscellaneous page, then submit the application with the receipt at the Student Support Cell): enrolment, Environmental Studies marks updation, result updation or correction, name correction, single subject certificate, verification certificate, transcript",
+        "Submit the offline application within 15 days of payment; an Application ID is issued after documents are accepted"
+      ],
+      "portal_ids": [
+        "ssc",
+        "ssc_misc_fee",
+        "doc_verification"
+      ],
+      "contact_names": [
+        "Shri Vivek Kumar Tiwari"
+      ],
+      "location": null,
+      "hours": null,
+      "email": "ssc@csjmu.ac.in",
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Student Support Cell notice (Mar 2024)"
+        }
+      ]
+    },
+    {
+      "id": "cafeteria",
+      "name": "Cafeteria",
+      "summary": "University cafeteria for breakfast, lunch, dinner and refreshments.",
+      "documents": [],
+      "steps": [],
+      "portal_ids": [],
+      "contact_names": [],
+      "location": null,
+      "hours": null,
+      "details": {
+        "serves": "Students, teachers, employees, officers, examiners and guests",
+        "kiosks_in_prototype": [
+          "Nescafe",
+          "Namaste India"
+        ]
+      },
+      "not_found": [
+        "Menu, prices and timings. Needs an on-campus visit.",
+        "Kiosk names are from your prototype and were not found in the sources I checked."
+      ],
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "Open Gym",
+      "summary": "Open gym.",
+      "documents": [],
+      "steps": [],
+      "portal_ids": [],
+      "contact_names": [],
+      "location": null,
+      "hours": null,
+      "not_found": [
+        "No public source found for timings, membership fee or in-charge. Needs an on-campus visit. Your prototype says free for students; not confirmed."
+      ],
+      "sources": []
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance",
+      "summary": "Estate and maintenance of buildings, electrical, water and other campus services.",
+      "documents": [],
+      "steps": [],
+      "portal_ids": [],
+      "contact_names": [
+        "Shri Jagdish Prasad Sharma",
+        "Shri Satish Chandra Madhukar"
+      ],
+      "location": null,
+      "hours": null,
+      "not_found": [
+        "Estate officer name, section room, complaint process and service times. Needs an office visit."
+      ],
+      "sources": [
+        {
+          "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+          "type": "official_mirror",
+          "collected_on": "2026-12-08",
+          "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+        }
+      ]
+    }
+  ],
+  "offices_and_officials": [
+    {
+      "office": "Vice Chancellor",
+      "name": "Prof. Vinay Kumar Pathak",
+      "designation": "Vice Chancellor",
+      "mobile": "9414189254",
+      "office_phone": "0512-2246602",
+      "email": "vcocsjmu@gmail.com",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Pro Vice Chancellor",
+      "name": "Prof. Sudhanshu Pandiya",
+      "designation": "Pro Vice Chancellor",
+      "mobile": "9415067155",
+      "office_phone": "0512-2246648",
+      "email": "sudhanshu@csjmu.ac.in",
+      "note": "The directory lists two slightly different mobile numbers for him (9415067155 and 9415068155). Confirm.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Registrar",
+      "name": "Shri Rakesh Kumar Mishra",
+      "designation": "Registrar",
+      "mobile": "9450608565",
+      "office_phone": "0512-2246610 / 0512-2246602",
+      "email": "registrar@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Finance Officer / Accounts",
+      "name": "Shri Ashok Kumar Tripathi",
+      "designation": "Finance Officer",
+      "mobile": "7007432292",
+      "office_phone": "0512-2246619",
+      "email": "csjmufocamp@gmail.com",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Controller of Examinations",
+      "name": "Shri Rakesh Kumar",
+      "designation": "Controller of Examination",
+      "mobile": "9580158704",
+      "office_phone": "0512-2246608",
+      "email": "coecsjmuniversity@gmail.com",
+      "note": "Exam notices also show coeoffice@csjmu.ac.in. Phones on exam letterhead: 0512-2246609 and 0512-2246608.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Examination (Deputy Registrar)",
+      "name": "Smt. Anjali Maurya",
+      "designation": "Deputy Registrar (Exam)",
+      "mobile": "9369601465",
+      "office_phone": null,
+      "email": null,
+      "note": "Same mobile number is listed for the SSC Assistant Registrar. Confirm which is correct.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Administration",
+      "name": "Shri Pramod Kumar Mishra",
+      "designation": "Deputy Registrar",
+      "mobile": "6306907806",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Affiliation",
+      "name": "Shri Saras Kapoor",
+      "designation": "Deputy Registrar",
+      "mobile": "8299730276",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Student Support Cell (SSC)",
+      "name": "Shri Vivek Kumar Tiwari",
+      "designation": "Assistant Registrar",
+      "mobile": "9369601465",
+      "office_phone": null,
+      "email": "ssc@csjmu.ac.in",
+      "note": "Same mobile number is listed for the Exam Deputy Registrar. Confirm.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Admission / SFS",
+      "name": "Shri Kauslendra Kumar Pandey",
+      "designation": "Assistant Registrar",
+      "mobile": "8840416495",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "RTI / IGRS",
+      "name": "Shri Asrad Hussain",
+      "designation": "Assistant Registrar",
+      "mobile": "8923620577",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Central Library (GSV)",
+      "name": "Shri Ashish Kumar Srivastava",
+      "designation": "Librarian",
+      "mobile": "9636912920",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Central Library (GSV)",
+      "name": "Smt. Sweta Pandey",
+      "designation": "Deputy Librarian",
+      "mobile": "8090802020",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Estate - Civil",
+      "name": "Shri Jagdish Prasad Sharma",
+      "designation": "Assistant Engineer (Civil)",
+      "mobile": "8920328465",
+      "office_phone": null,
+      "email": null,
+      "note": "Candidate in-charge for the Civil & Carpentry maintenance team.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Estate - Electrical (Vidyut)",
+      "name": "Shri Satish Chandra Madhukar",
+      "designation": "Assistant Engineer (Electrical)",
+      "mobile": "9450029410",
+      "office_phone": null,
+      "email": null,
+      "note": "Candidate in-charge for the Electrical maintenance team.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Dean Student Welfare",
+      "name": "Dr. Anshu Yadav",
+      "designation": "Dean Student Welfare",
+      "mobile": "9935428759",
+      "office_phone": null,
+      "email": "anshuyadav@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Dean Academics",
+      "name": "Prof. Brishti Mitra",
+      "designation": "Dean Academics",
+      "mobile": "9935167873",
+      "office_phone": null,
+      "email": "dean_acad@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Dean Administration",
+      "name": "Prof. Neeraj Kumar Singh",
+      "designation": "Dean",
+      "mobile": "9335384011",
+      "office_phone": null,
+      "email": "nks@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Hostel Administration",
+      "name": "Dr. Birendra Pratap Singh",
+      "designation": "Chief Warden",
+      "mobile": "8840239360",
+      "office_phone": null,
+      "email": "bpsingh@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Chief Proctor",
+      "name": "Prof. Shashikant Tripathi",
+      "designation": "Chief Proctor",
+      "mobile": "9165356833",
+      "office_phone": null,
+      "email": "chiefproctor@csjmu.ac.in",
+      "note": "A second number, 9415132492, is listed next to the chiefproctor email in the administration table. Confirm which is current.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Campus Examination Cell",
+      "name": "Prof. Prabhat Dwivedi",
+      "designation": "In-charge",
+      "mobile": "8795838165",
+      "office_phone": null,
+      "email": null,
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Centre for Development of Courses (CDC)",
+      "name": "Prof. R.K. Dwivedi",
+      "designation": "Director CDC / Director, School of Basic Sciences",
+      "mobile": "7905507954",
+      "office_phone": "0512-2246615",
+      "email": "cdc@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Engineering & Technology (UIET)",
+      "name": "Dr. Alok Kumar",
+      "designation": "Director",
+      "mobile": "7007713064",
+      "office_phone": null,
+      "email": "alok@csjmu.ac.in",
+      "note": "Your prototype shows +91 9369601480 for him. The directory shows 7007713064. Confirm which is correct.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "UIET - Electronics & Communication Engg.",
+      "name": "Er. Preeti Singh",
+      "designation": "Assistant Professor",
+      "mobile": "6306647557",
+      "office_phone": null,
+      "email": "preetisingh@csjmu.ac.in",
+      "note": "Number matches your prototype.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Business Management",
+      "name": "Prof. Sudhanshu Pandiya",
+      "designation": "Director",
+      "mobile": "9415067155",
+      "office_phone": null,
+      "email": "sudhanshu@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Arts, Humanities & Social Sciences",
+      "name": "Dr. Amit Kumar",
+      "designation": "Director",
+      "mobile": "9451053821",
+      "office_phone": null,
+      "email": "amitk@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Atal Bihari Vajpayee School of Legal Studies",
+      "name": "Ms. Smriti Roy",
+      "designation": "Director",
+      "mobile": "8600890129",
+      "office_phone": null,
+      "email": "smritiroyllm@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Languages",
+      "name": "Dr. Sarvesh Mani Tripathi",
+      "designation": "Director",
+      "mobile": "9462938849",
+      "office_phone": null,
+      "email": "sarveshmanitripathi@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Pharmaceutical Sciences",
+      "name": "Dr. Nisha Sharma",
+      "designation": "Director",
+      "mobile": "7007508359",
+      "office_phone": null,
+      "email": "nishasharma@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Teacher Education",
+      "name": "Dr. Tanuja Bhatt",
+      "designation": "Director",
+      "mobile": "7906249818",
+      "office_phone": null,
+      "email": "tanuja@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Health Sciences",
+      "name": "Dr. Munish Rastogi",
+      "designation": "Director",
+      "mobile": "9450164012",
+      "office_phone": null,
+      "email": "munishrastogi@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Fine Art & Performing Art",
+      "name": "Dr. Mithaee Lal",
+      "designation": "Director",
+      "mobile": "8840274431",
+      "office_phone": null,
+      "email": "mithaeelal@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Life Sciences & Biotechnology",
+      "name": "Dr. Anuradha Kalani",
+      "designation": "Director",
+      "mobile": "8081223350",
+      "office_phone": null,
+      "email": "anukalani@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Agriculture Sciences & Technology",
+      "name": "Dr. Himanshu Trivedi",
+      "designation": "Director",
+      "mobile": "7376102877",
+      "office_phone": null,
+      "email": "himanshu@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "School of Hotel Management",
+      "name": "Mr. Saurabh Tripathi",
+      "designation": "Director",
+      "mobile": "9307339383",
+      "office_phone": null,
+      "email": "saurabhtripathi@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Hospitality",
+      "name": "Ar. Prashant Singh",
+      "designation": "Director",
+      "mobile": "7355541154",
+      "office_phone": null,
+      "email": "prashantsingh@csjmu.ac.in",
+      "note": null,
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    },
+    {
+      "office": "Physical Education & Sports",
+      "name": "Dr. Rajesh Pratap Singh",
+      "designation": "Associate Professor, Physical Education",
+      "mobile": "9792003292",
+      "office_phone": null,
+      "email": "kanpuruniversitysports@gmail.com",
+      "note": "Candidate contact for sports calendar. Email also: dphysicaleducation@csjmu.ac.in",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      },
+      "appointment_consent_obtained": false,
+      "verified": "not_call_tested"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "admin",
+      "name": "Administrative Block",
+      "prototype_short": "Admin Block",
+      "facts": "Built in the 1970s. Houses general, affiliation, examination, academic, research, accounts and finance and degree sections. Also the Registrar and VC offices.",
+      "floors_rooms": null,
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "acad",
+      "name": "Academic Block",
+      "facts": null,
+      "floors_rooms": null,
+      "coordinates": null,
+      "sources": [],
+      "not_found": "No public description found. The prototype puts the Examination Cell here; the exam letterhead does not state a building."
+    },
+    {
+      "id": "lib",
+      "name": "Ganesh Shanker Vidyarthi (GSV) Central Library",
+      "facts": "Established 1968. More than 100,000 books and access to about 5,000 e-journals. Automated with SOUL software and OPAC on the web. Air-conditioned and Wi-Fi enabled per other sources.",
+      "hours": "8:00 AM to 9:00 PM, including Sundays (stated in the 2021 brochure; confirm current timing)",
+      "contacts": [
+        "Shri Ashish Kumar Srivastava (Librarian)",
+        "Smt. Sweta Pandey (Deputy Librarian)"
+      ],
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        },
+        {
+          "url": "https://csjmu.ac.in/facilities/central-library/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "uiet",
+      "name": "University Institute of Engineering & Technology (UIET) / School of Engineering & Technology",
+      "facts": "Runs B.Tech counselling document verification. Annual student events: Freshers welcome (first week of September), Spandan (cultural fest, October), Techmart (technical fest), Sportica (sports meet).",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/uiet-kanpur/student-activities/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "name": "Banks and Post Office",
+      "facts": "Union Bank of India and Bank of Baroda branches (CSJM University, Kalyanpur, Kanpur). Post office and shops are in separate buildings.",
+      "hours": null,
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "aud",
+      "name": "Auditorium (Virangana Lakshmibai Auditorium)",
+      "facts": "Air-conditioned auditorium. The 2021 brochure states seating of over 1,500. Convocations are held here per university pages.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        },
+        {
+          "url": "https://applications.csjmu.ac.in/naacfiles/criteria4/2022-2023/4.1.3. Availability_fnl.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "mph",
+      "name": "Multi-Purpose Hall",
+      "facts": "In the centre of the campus. Capacity of more than 1,000 people. Used for badminton, table tennis, judo, cultural programmes, debates, the intercollegiate youth festival, book exhibitions and International Yoga Day.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health Centre (Institute of Health Sciences)",
+      "facts": "OPD, beds for inpatients, pathology tests, ECG, minor OT. Doctors in medicine, orthopaedics, obstetrics and gynae, paediatrics, general surgery, ophthalmology, clinical psychology, psychiatry, ENT and dental.",
+      "hours": null,
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "intl",
+      "name": "International Centre",
+      "facts": null,
+      "coordinates": null,
+      "sources": [],
+      "not_found": "Name taken from your prototype. No public description found."
+    },
+    {
+      "id": "est",
+      "name": "Estate & Maintenance",
+      "facts": null,
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+          "type": "official_mirror",
+          "collected_on": "2026-12-08",
+          "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+        }
+      ],
+      "not_found": "Location not found. Assistant Engineers (Civil and Electrical) are listed in the directory."
+    },
+    {
+      "id": "gym",
+      "name": "Open Gym",
+      "facts": null,
+      "coordinates": null,
+      "sources": [],
+      "not_found": "No public source found."
+    },
+    {
+      "id": "cafe",
+      "name": "Cafeteria",
+      "facts": "Serves breakfast, lunch, dinner and refreshments to students, teachers, staff, examiners and guests. Lawns and water tanks around it.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "name": "Hostels",
+      "facts": "Two boys hostels and four girls hostels. Mess, reading room, common room, badminton and basketball grounds, indoor games.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "stad",
+      "name": "Stadium",
+      "facts": "400 m track, hammer throw, long jump and short jump, cricket, basketball, badminton, volleyball, kho-kho, kabaddi, hockey. Open to students, teachers, officers and employees of the university and teachers and students of affiliated colleges.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "other_swim",
+      "name": "Swimming pool \"Funstroke\"",
+      "facts": "Described as at par with international standards in the 2021 brochure.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "other_eval",
+      "name": "Central Evaluation Building",
+      "facts": "Three-storey, fully air-conditioned building for centralised answer-book evaluation.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    },
+    {
+      "id": "other_edp",
+      "name": "EDP Centre",
+      "facts": "Data processing centre holding statistical records of students, research scholars and guides.",
+      "coordinates": null,
+      "sources": [
+        {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "University infrastructure brochure (2021 print)"
+        }
+      ]
+    }
+  ],
+  "hostels": {
+    "summary": "Two boys hostels and four girls hostels on campus.",
+    "list": [
+      {
+        "name": "Shivaji Boys Hostel",
+        "gender": "boys"
+      },
+      {
+        "name": "Swarn Jayanti Boys Hostel",
+        "gender": "boys"
+      },
+      {
+        "name": "Ganga Girls Hostel",
+        "gender": "girls"
+      },
+      {
+        "name": "Saraswati Girls Hostel",
+        "gender": "girls"
+      },
+      {
+        "name": "Triveni Girls Hostel",
+        "gender": "girls",
+        "warden_per_university_committee_document": "Dr. Pushpa Mamoria (document date unclear; confirm)"
+      },
+      {
+        "name": "Kaveri Girls Hostel",
+        "gender": "girls"
+      }
+    ],
+    "chief_warden": {
+      "name": "Dr. Birendra Pratap Singh",
+      "mobile": "8840239360",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      }
+    },
+    "facilities": [
+      "Mess",
+      "Reading room",
+      "Common room",
+      "Badminton and basketball grounds",
+      "Indoor games"
+    ],
+    "fees_reported_by_third_party_sites": {
+      "warning": "These sites disagree with each other. Do NOT show fees in the app until the Hostel Administration confirms them.",
+      "reports": [
+        {
+          "site": "getmyuni (2026 page)",
+          "figures": {
+            "Shivaji Boys": 28180,
+            "Swarn Jayanti Boys": 36370,
+            "Ganga Girls EWS": 20620,
+            "Ganga Girls attached": 30700,
+            "Kaveri Girls non-attached": 28180,
+            "Triveni Girls attached": 30700,
+            "Triveni Girls non-attached": 28180,
+            "Saraswati Girls attached": 30700,
+            "Saraswati Girls non-attached": 28180
+          }
+        },
+        {
+          "site": "collegebatch",
+          "figures": {
+            "Shivaji Boys": 25180,
+            "Swarn Jayanti Boys": 33370
+          },
+          "mess_yearly": 48000
+        },
+        {
+          "site": "collegedunia",
+          "figures": {
+            "Shivaji Boys": 22680,
+            "Swarn Jayanti Boys": 30870,
+            "Ganga Girls EWS": 15120
+          }
+        },
+        {
+          "site": "findmycollege (updated 23 Jul 2026)",
+          "figures": {
+            "boys_annual_including_mess": "76,900 to 85,090",
+            "girls_annual_including_mess": "69,340 to 79,420"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://getmyuni.com/college/chatrapati-sahuji-maharaj-csjm-kanpur-university-kanpur-courses-fees",
+          "type": "third_party",
+          "collected_on": "2026-12-08"
+        },
+        {
+          "url": "https://www.collegebatch.com/1569-chhatrapati-shahu-ji-maharaj-university-hostel-fees-facilities-kanpur",
+          "type": "third_party",
+          "collected_on": "2026-12-08"
+        },
+        {
+          "url": "https://s4.collegedunia.com/university/25931-chhatrapati-shahu-ji-maharaj-university-csjmu-kanpur/hostel",
+          "type": "third_party",
+          "collected_on": "2026-12-08"
+        },
+        {
+          "url": "https://findmycollege.com/colleges/chhatrapati-shahu-ji-maharaj-university-csjmu-kanpur-2080/syllabus",
+          "type": "third_party",
+          "collected_on": "2026-12-08"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      },
+      {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      }
+    ]
+  },
+  "events": {
+    "items": [
+      {
+        "id": "cal01",
+        "title": "Odd semester fee submission",
+        "type": "academic",
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-15",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal02",
+        "title": "Registration for 2nd year onwards (in departments)",
+        "type": "academic",
+        "start_date": "2026-07-15",
+        "end_date": "2026-07-17",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal03",
+        "title": "Orientation for 1st year students",
+        "type": "academic",
+        "start_date": "2026-07-18",
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal04",
+        "title": "Classes commence (odd semester)",
+        "type": "academic",
+        "start_date": "2026-07-20",
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal05",
+        "title": "Quiz 1 week",
+        "type": "exam",
+        "start_date": "2026-08-17",
+        "end_date": "2026-08-22",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal06",
+        "title": "Cultural, literary and artistic events (department level)",
+        "type": "cultural",
+        "start_date": "2026-08-31",
+        "end_date": "2026-09-05",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal07",
+        "title": "Mid-semester examination",
+        "type": "exam",
+        "start_date": "2026-09-21",
+        "end_date": "2026-09-26",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "Also confirmed by the separate mid-semester notice.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/09/Mid-Semester-Exam-Odd-2026-27-Schedule.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      },
+      {
+        "id": "cal08",
+        "title": "Inter-departmental sports week",
+        "type": "sports",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-10",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal09",
+        "title": "Quiz 2 week",
+        "type": "exam",
+        "start_date": "2026-10-30",
+        "end_date": "2026-11-05",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal10",
+        "title": "Diwali break",
+        "type": "academic",
+        "start_date": "2026-11-06",
+        "end_date": "2026-11-12",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal11",
+        "title": "Yuva Mahotsav",
+        "type": "cultural",
+        "start_date": "2026-11-13",
+        "end_date": "2026-11-15",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal12",
+        "title": "Last day of classes (odd semester)",
+        "type": "academic",
+        "start_date": "2026-11-21",
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal13",
+        "title": "End semester examination",
+        "type": "exam",
+        "start_date": "2026-11-25",
+        "end_date": "2026-12-12",
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal14",
+        "title": "Last day of showing copies",
+        "type": "exam",
+        "start_date": "2026-12-19",
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "cal15",
+        "title": "Result declaration (odd semester)",
+        "type": "exam",
+        "start_date": "2026-12-24",
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "CSJMU (campus)",
+        "details": "The calendar PDF text is scrambled. Event-to-date matching was rebuilt in order and every weekday label in the PDF matches, so it is very likely correct. Confirm against the PDF.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "id": "uiet01",
+        "title": "UIET Freshers welcome",
+        "type": "cultural",
+        "start_date": null,
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "UIET students",
+        "details": "Usually first week of September each year.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/uiet-kanpur/student-activities/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        "recurring": "yearly"
+      },
+      {
+        "id": "uiet02",
+        "title": "Spandan (UIET cultural fest)",
+        "type": "cultural",
+        "start_date": null,
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "UIET students",
+        "details": "Usually October each year.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/uiet-kanpur/student-activities/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        "recurring": "yearly"
+      },
+      {
+        "id": "uiet03",
+        "title": "Techmart (UIET technical fest)",
+        "type": "competition",
+        "start_date": null,
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "UIET students",
+        "details": "Annual. Month not stated.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/uiet-kanpur/student-activities/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        "recurring": "yearly"
+      },
+      {
+        "id": "uiet04",
+        "title": "Sportica (UIET annual sports meet)",
+        "type": "sports",
+        "start_date": null,
+        "end_date": null,
+        "time": null,
+        "venue": null,
+        "organiser": "UIET students",
+        "details": "Annual, open to colleges of the university. Month not stated.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/uiet-kanpur/student-activities/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        "recurring": "yearly"
+      },
+      {
+        "id": "conv",
+        "title": "Annual convocation",
+        "type": "academic",
+        "start_date": null,
+        "end_date": null,
+        "time": null,
+        "venue": "Auditorium (per past convocation pages)",
+        "organiser": "CSJMU (campus)",
+        "details": "Held on campus every year. No 2026-27 date found.",
+        "tentative": false,
+        "source": {
+          "url": "https://csjmu.ac.in/events/39th-convocation/",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        },
+        "recurring": "yearly"
+      }
+    ],
+    "gap": "Even semester 2026-27 calendar for the campus was not found. Add it from csjmu.ac.in when released. Sports and cultural dates beyond the calendar need the Physical Education department and student clubs."
+  },
+  "forms_and_documents": {
+    "items": [
+      {
+        "name": "Merit-cum-Means Scholarship guidelines",
+        "type": "guidelines_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Merit-cum-Means Scholarship guidelines (from 2025-26)"
+        }
+      },
+      {
+        "name": "Withdrawal and Fee Refund Policy 2026-27",
+        "type": "policy_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Withdrawal and Fee Refund Policy 2026-27"
+        }
+      },
+      {
+        "name": "Student Support Cell services and documents notice",
+        "type": "notice_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Student Support Cell notice (Mar 2024)"
+        }
+      },
+      {
+        "name": "Ph.D. Admission 2026-27 Document Verification Form",
+        "type": "form_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/07/Ph.D.-Entrance-2026-27-Letter-and-Guidelines-Documents-Verification-Form.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/07/Ph.D.-Entrance-2026-27-Letter-and-Guidelines-Documents-Verification-Form.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      },
+      {
+        "name": "Odd Semester Academic Calendar 2026-27",
+        "type": "calendar_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08",
+          "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+        }
+      },
+      {
+        "name": "Mid Semester Exam Odd 2026-27 schedule",
+        "type": "schedule_pdf",
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/09/Mid-Semester-Exam-Odd-2026-27-Schedule.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/09/Mid-Semester-Exam-Odd-2026-27-Schedule.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      },
+      {
+        "name": "Admission brochure 2026-27",
+        "type": "brochure_pdf",
+        "url": "https://csjmu.ac.in/admissions2627/admission-brochure-2026-27.pdf",
+        "source": {
+          "url": "https://csjmu.ac.in/admissions2627/admission-brochure-2026-27.pdf",
+          "type": "official",
+          "collected_on": "2026-12-08"
+        }
+      }
+    ],
+    "gap": "I could only read the text of PDFs. I could not download the original blank form files from csjmu.ac.in. Your 8 prototype downloads (admission form, exam form guidelines, scholarship checklist, migration application, hostel allotment, fee guide, duplicate ID card, transcript request) are not all published as standalone PDFs that I could find. The migration, marksheet, degree and transcript services run through the portals above."
+  },
+  "maintenance": {
+    "teams": [
+      {
+        "id": "electrical",
+        "name": "Electrical Section",
+        "in_charge_candidate": {
+          "name": "Shri Satish Chandra Madhukar",
+          "designation": "Assistant Engineer (Electrical)",
+          "mobile": "9450029410",
+          "source": {
+            "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+            "type": "official_mirror",
+            "collected_on": "2026-12-08",
+            "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+          }
+        }
+      },
+      {
+        "id": "plumbing",
+        "name": "Plumbing & Water Supply",
+        "in_charge_candidate": null
+      },
+      {
+        "id": "civil",
+        "name": "Civil & Carpentry",
+        "in_charge_candidate": {
+          "name": "Shri Jagdish Prasad Sharma",
+          "designation": "Assistant Engineer (Civil)",
+          "mobile": "8920328465",
+          "source": {
+            "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+            "type": "official_mirror",
+            "collected_on": "2026-12-08",
+            "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+          }
+        }
+      },
+      {
+        "id": "it",
+        "name": "IT & Network Support",
+        "in_charge_candidate": null
+      },
+      {
+        "id": "housekeeping",
+        "name": "Housekeeping & Sanitation",
+        "in_charge_candidate": null
+      },
+      {
+        "id": "grounds",
+        "name": "Grounds & Horticulture",
+        "in_charge_candidate": null
+      },
+      {
+        "id": "safety",
+        "name": "Security & Safety",
+        "in_charge_candidate": {
+          "name": "Prof. Shashikant Tripathi",
+          "designation": "Chief Proctor (proctorial office; confirm whether security reports to him)",
+          "mobile": "9165356833",
+          "source": {
+            "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+            "type": "official_mirror",
+            "collected_on": "2026-12-08",
+            "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+          }
+        }
+      },
+      {
+        "id": "lift",
+        "name": "Lift & Mechanical",
+        "in_charge_candidate": null
+      },
+      {
+        "id": "general",
+        "name": "General Maintenance Desk",
+        "in_charge_candidate": null
+      }
+    ],
+    "priority_service_times": {
+      "status": "ASSUMED in prototype, not confirmed",
+      "critical_hours": 4,
+      "high_hours": 24,
+      "normal_days": 3,
+      "low_days": 7,
+      "action": "Get the Estate officer to approve or change these."
+    },
+    "staff_accounts": {
+      "status": "Not collected",
+      "note": "Real staff names and phone numbers for each team must come from the Estate & Maintenance Section. Do not ship the demo PIN 1234."
+    },
+    "gaps": [
+      "Estate officer name and section location",
+      "Names for plumbing, IT, housekeeping, grounds, lift teams",
+      "Complaint process currently used (register, phone, WhatsApp)",
+      "Emergency numbers (security, fire, health centre)",
+      "Complaint location list (buildings, floors, hostel blocks)"
+    ]
+  },
+  "faqs": [
+    {
+      "dept": "admissions",
+      "question": "Where do I apply for admission to CSJMU?",
+      "answer": "Apply on the university admission portal, csjmuadm.samarth.edu.in. Admission notices, merit lists and counselling notices are posted under Public Notices on the same portal. For 2026-27 the portal showed registration as closed with a deadline of 13 Nov 2026, so watch it for later cycles.",
+      "source": {
+        "url": "https://csjmuadm.samarth.edu.in/",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "dept": "admissions",
+      "question": "Where is B.Tech counselling document verification done?",
+      "answer": "For B.Tech counselling, document verification and fee submission for allotted candidates are done at UIET, CSJMU Kanpur, on dates in the counselling schedule. The university says dates may be revised.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/04/Schedule-for-Counseeling-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "dept": "admissions",
+      "question": "Whom do I contact for Ph.D. admission?",
+      "answer": "Write to phdinfo@csjmu.ac.in or research@csjmu.ac.in.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/07/Ph.D.-Entrance-2026-27-Letter-and-Guidelines-Documents-Verification-Form.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "dept": "exams",
+      "question": "How do I fill my exam form and get my admit card?",
+      "answer": "Log in to erp.csjmu.ac.in with your university login ID, fill the regular exam form, pay the fee with the Pay now link, and after the fee status shows success open the admit card window to download or print it.",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "dept": "exams",
+      "question": "Where can I see my result?",
+      "answer": "Use results.csjmu.ac.in. NEP-pattern results are also at sis.csjmu.ac.in/student/results.",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "dept": "exams",
+      "question": "How do I apply for scrutiny or challenge evaluation?",
+      "answer": "Apply online through the scrutiny page of the student services portal or the SIS scrutiny page.",
+      "source": {
+        "url": "https://applications.csjmu.ac.in/naacfiles/criteria2/IT Integration and reform apr.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University IT integration / examination process document"
+      }
+    },
+    {
+      "dept": "exams",
+      "question": "How can I contact the Controller of Examinations office?",
+      "answer": "Phone 0512-2246608 or 0512-2246609. Email coecsjmuniversity@gmail.com or coeoffice@csjmu.ac.in.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/coe-408-2026.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Exam letterhead: phones 0512-2246609 and 0512-2246608, coeoffice@csjmu.ac.in"
+      }
+    },
+    {
+      "dept": "exams",
+      "question": "When are the end semester exams and results for the odd semester 2026-27 (campus)?",
+      "answer": "End semester examination runs from 25 Nov to 12 Dec 2026. Last day of showing copies is 19 Dec 2026 and result declaration is 24 Dec 2026, as per the academic calendar.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/05/ODD-semester-Academic-Calendar-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Academic Calendar 2026-27 Odd Semester (campus), dated 12-05-2026"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "How do I get a migration certificate?",
+      "answer": "Apply through the Faceless Student Services portal, ssc.csjmu.ac.in. Migration certificates are available for all courses from 2013 for non-medical and from 2015 for medical courses.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "Can I get a duplicate marksheet or duplicate degree?",
+      "answer": "Yes. Duplicate marksheets and degree or duplicate degree for all courses from 1968 onwards are applied for on the Faceless Student Services portal.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "How do I get a provisional certificate?",
+      "answer": "Provisional certificates for the current session are available through the Faceless Student Services portal.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "Which Student Support Cell services need a visit?",
+      "answer": "Enrolment, Environmental Studies marks updation, result updation or correction, name correction, single subject certificate, verification certificate and transcript are handled offline. Pay the fee on the SSC miscellaneous-services payment page, then submit the application with the fee receipt at the Student Support Cell within 15 days of payment.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "Can I pay SSC service fees into the university bank account directly?",
+      "answer": "No. The notice tells students not to pay SSC service fees into the university account directly unless a competent authority permits it. Use the SSC miscellaneous-services payment page.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "records",
+      "question": "How does an employer verify my degree or marksheet?",
+      "answer": "Employers, HODs or Directors can use the Educational Document Verification Portal. It covers most courses except medical, B.Tech and Ph.D., which are being moved online.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2024/03/Ssconline.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Student Support Cell notice (Mar 2024)"
+      }
+    },
+    {
+      "dept": "fees",
+      "question": "How do I get a refund if I withdraw my admission?",
+      "answer": "Submit an online application on the Fee Refund Portal with the required documents. Cancelling admission alone does not entitle you to a refund. For 2026-27 the university follows the UGC fee refund policy for 2025-26 until a new one is notified.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Withdrawal and Fee Refund Policy 2026-27"
+      }
+    },
+    {
+      "dept": "fees",
+      "question": "How much fee is refunded if I withdraw?",
+      "answer": "Under the UGC table the university follows: 100 percent if you withdraw 15 or more days before the notified last date of admission, 90 percent if less than 15 days before, 80 percent within 15 days after, 50 percent between 16 and 30 days after, and 0 percent after 30 days. Caution money and security deposit are refunded in full. The UGC circular also sets date-specific cut-offs for each year, so check the Fee Refund Portal for your case.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Withdrawal and Fee Refund Policy 2026-27"
+      }
+    },
+    {
+      "dept": "fees",
+      "question": "Can the university keep my original certificates?",
+      "answer": "No. Under the UGC rules quoted in the policy, institutions may ask for self-attested copies, must verify originals in your presence and return them immediately, and cannot hold originals.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2026/11/Fee-Refund-Policy-2026-27.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Withdrawal and Fee Refund Policy 2026-27"
+      }
+    },
+    {
+      "dept": "scholarships",
+      "question": "What is the Merit-cum-Means Scholarship?",
+      "answer": "A university scheme for campus students from low-income families. You need parental income up to Rs 2,00,000 a year, a place in the top 25 percentile of your programme, no backlog, no disciplinary issue, and no other scholarship. It is available after finishing the first year and pays 25 percent of the annual tuition fee.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Merit-cum-Means Scholarship guidelines (from 2025-26)"
+      }
+    },
+    {
+      "dept": "scholarships",
+      "question": "Where do I submit my Merit-cum-Means application?",
+      "answer": "Submit the statement of particulars, income certificate and affidavit to your Director or Head of School or Department, who forwards it to the Registrar.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Merit-cum-Means Scholarship guidelines (from 2025-26)"
+      }
+    },
+    {
+      "dept": "scholarships",
+      "question": "Can I get Merit-cum-Means if I already have another scholarship?",
+      "answer": "No. If you receive a scholarship from any other source, you are not eligible and must give an affidavit with the application.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2025/07/merit-cum-means-scholarship-csjmu-2025.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "Merit-cum-Means Scholarship guidelines (from 2025-26)"
+      }
+    },
+    {
+      "dept": "scholarships",
+      "question": "What are the UP Scholarship 2026-27 dates?",
+      "answer": "News reports say fresh registration closed on 31 Oct 2026, the printed form with documents was due at the college by 4 Nov 2026, and payments were scheduled from 21 Dec 2026 for fresh applicants. These are from news sites, so confirm on scholarship.up.gov.in or with the nodal officer.",
+      "source": {
+        "url": "https://www.pw.live/news/up-scholarship-2026-27-deadline-to-submit-application",
+        "type": "third_party",
+        "collected_on": "2026-12-08"
+      }
+    },
+    {
+      "dept": "hostel",
+      "question": "How many hostels are there?",
+      "answer": "There are two boys hostels (Shivaji, Swarn Jayanti) and four girls hostels (Ganga, Saraswati, Triveni, Kaveri) on campus, with a mess, reading room, common room, badminton and basketball grounds and indoor games.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "hostel",
+      "question": "Who is the Chief Warden?",
+      "answer": "Dr. Birendra Pratap Singh is listed as Chief Warden in the university directory (mobile 8840239360). Confirm before publishing.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      }
+    },
+    {
+      "dept": "library",
+      "question": "What are the central library timings?",
+      "answer": "The 2021 university brochure states 8:00 AM to 9:00 PM, including Sundays. Confirm the current timing at the library.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "library",
+      "question": "How big is the library collection?",
+      "answer": "More than 100,000 books and access to about 5,000 e-journals, with an online catalogue (OPAC).",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "campus",
+      "question": "Where is the campus?",
+      "answer": "Kalyanpur, Kanpur - 208024, by G.T. Road, on 264 acres.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "campus",
+      "question": "Which banks and post office are on campus?",
+      "answer": "Union Bank of India and Bank of Baroda have branches on the campus, and a post office and shops are in separate buildings.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "campus",
+      "question": "What does the health centre offer?",
+      "answer": "OPD, inpatient beds, pathology tests, ECG, minor OT and specialists including medicine, orthopaedics, gynae, paediatrics, surgery, ophthalmology, clinical psychology, psychiatry, ENT and dental.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "campus",
+      "question": "What sports facilities are there?",
+      "answer": "The stadium has a 400 m track, hammer throw, long and short jump, cricket, basketball, badminton, volleyball, kho-kho, kabaddi and hockey. The Multi-Purpose Hall hosts indoor games like badminton and table tennis. There is also a swimming pool.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "cafeteria",
+      "question": "Who can use the cafeteria?",
+      "answer": "Students, teachers, employees, officers, examiners and guests visiting the university.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/17-24.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "grievance",
+      "question": "How can students raise a grievance?",
+      "answer": "The university has an online grievance portal, an Internal Complaint Committee for gender-related grievances, and a call centre for student queries. Contact the Dean Student Welfare for guidance.",
+      "source": {
+        "url": "https://csjmu.ac.in/wp-content/uploads/docs/2021/08/25-32.pdf",
+        "type": "official",
+        "collected_on": "2026-12-08",
+        "note": "University infrastructure brochure (2021 print)"
+      }
+    },
+    {
+      "dept": "maintenance",
+      "question": "How do I report a broken fan, light or water leak?",
+      "answer": "Use the Maintenance Desk in the app. The Estate section has an Assistant Engineer for Civil and one for Electrical works. Service times are still to be confirmed with the Estate officer.",
+      "source": {
+        "url": "https://www.indiacustomercare.com/chhatrapati-shahu-ji-maharaj-university-kanpur-csjmu-contact",
+        "type": "official_mirror",
+        "collected_on": "2026-12-08",
+        "note": "Third-party copy of the CSJMU telephone directory (page dated 30 Nov 2026). Numbers can change; call-test before publishing."
+      }
+    }
+  ],
+  "survey_template": {
+    "title": "CSJMU Student Help Desk survey",
+    "intro": "Takes 2 minutes. No name, roll number or phone number needed.",
+    "target_responses": "50 to 100",
+    "questions": [
+      {
+        "q": "Which year and department are you in?",
+        "type": "short_text"
+      },
+      {
+        "q": "Which task took you the most time or effort on campus?",
+        "type": "multiple_choice",
+        "options": [
+          "Admission",
+          "Exam form / admit card",
+          "Scholarship",
+          "ID card",
+          "Migration / marksheet / degree",
+          "Hostel",
+          "Fee payment or refund",
+          "Finding an office or building",
+          "Other"
+        ]
+      },
+      {
+        "q": "Which office or building was hard to find?",
+        "type": "short_text"
+      },
+      {
+        "q": "Which campus problem keeps coming back? (fan, light, water, Wi-Fi, cleanliness etc.)",
+        "type": "paragraph"
+      },
+      {
+        "q": "What information could you not find online?",
+        "type": "paragraph"
+      },
+      {
+        "q": "Which features would you use?",
+        "type": "checkboxes",
+        "options": [
+          "Campus map and directions",
+          "Events and sports calendar",
+          "Appointment with sir/madam",
+          "Maintenance complaint tracking",
+          "Document and process guides",
+          "FAQ assistant"
+        ]
+      },
+      {
+        "q": "How easy was it to get help from offices? (1 to 5)",
+        "type": "linear_scale"
+      },
+      {
+        "q": "What else do you want in this app?",
+        "type": "paragraph"
+      }
+    ],
+    "status": "Template only. Responses must be collected from real students."
+  },
+  "data_gaps": [
+    {
+      "item": "Room and floor numbers (for example Room 4, Room 12, Room 21 in the prototype)",
+      "why": "No public source lists them",
+      "how": "Visit each office, photograph the door board"
+    },
+    {
+      "item": "Office opening hours (Mon-Sat 10:00-17:00 in the prototype)",
+      "why": "No public source found",
+      "how": "Check the notice at each office; ask staff about Saturday and lunch"
+    },
+    {
+      "item": "Building coordinates, road names and entrance directions",
+      "why": "Only the master plan image has them",
+      "how": "Drop pins in Google Maps; use the master plan"
+    },
+    {
+      "item": "Course-wise fee table, ID card process and fee",
+      "why": "Differs by programme or not published",
+      "how": "Admission portal notices and the Accounts / Student Services counters"
+    },
+    {
+      "item": "Cafeteria menu, prices, timings; gym timings and fees",
+      "why": "No public source found",
+      "how": "Visit and photograph boards; ask in-charge"
+    },
+    {
+      "item": "Maintenance staff, Estate officer, complaint process, service times, emergency numbers",
+      "why": "Internal information",
+      "how": "Meet the Estate & Maintenance Section with a permission letter"
+    },
+    {
+      "item": "Appointment consent and notification channel for each officer",
+      "why": "Needs each person to agree",
+      "how": "Ask each officer; keep numbers private"
+    },
+    {
+      "item": "Student survey responses",
+      "why": "Needs real students",
+      "how": "Use the survey template"
+    },
+    {
+      "item": "Blank original forms as PDF files",
+      "why": "I could only read text of PDFs",
+      "how": "Download from the portals or collect from counters"
+    },
+    {
+      "item": "Call-test of every phone number",
+      "why": "Numbers come from a published directory copy",
+      "how": "Call or WhatsApp each one once"
+    }
+  ]
+}
